@@ -1,0 +1,89 @@
+* {
+    color: #F3ECE1;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1A1A1A;
+    background-image: radial-gradient(#7d584b 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', 'Segoe UI', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+p, li, button, .nav-buttons button {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+section {
+    background-color: #E65A19;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 0 0 15px 0;
+    cursor: default;
+}
+
+section:hover {
+    background-color: #181818;
+}
+
+section, header {
+    border: 2px solid #faf6efb6;
+}
+
+main {
+    align-items: stretch;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 10px;
+    background-color: #E65A19;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.container {
+    padding: 18px;
+}
+
+.separador {
+    height: 2px;
+    background-color: #C99B41;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.nav-buttons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-buttons button, button {
+    color: #F3ECE1;
+    background-color: #242424;
+    border: 1px solid #C99B41;
+    padding: 10px 25px;
+    border-radius: 5px;
+    width: 50%;
+}
+
+button:hover {
+    background-color: #C99B41;
+    color: #1A1A1A;
+    cursor: pointer;
+}
+
+header h1 {
+    font-size: 60px;
+}
